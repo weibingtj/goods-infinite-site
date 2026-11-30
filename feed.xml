@@ -6,7 +6,14 @@
     <atom:link href="https://www.goods-infinite.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Structured, source-clear guides on entering the China market, 1210 bonded import, import agents and compliance.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 03:44:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:47:50 +0000</lastBuildDate>
+    <item>
+      <title>Payment Terms When Selling to China: A Risk Guide</title>
+      <link>https://www.goods-infinite.com/insights/china-payment-terms-trade-finance-distributors</link>
+      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-payment-terms-trade-finance-distributors</guid>
+      <pubDate>2026-11-30 00:00:00 +0000</pubDate>
+      <description>Payment terms decide who finances the gap between shipping goods to China and collecting cash — and China&#x27;s own rules cap how fast your distributor gets paid downstream. This guide maps the 60-day rules that govern a Chinese distributor&#x27;s cash cycle, the ladder from prepayment to letters of credit to open account, what credit insurance does and does not cover, and the clauses that make your terms enforceable.</description>
+    </item>
     <item>
       <title>China Market Entry: What Import Data Really Shows</title>
       <link>https://www.goods-infinite.com/insights/china-market-entry-import-data</link>
@@ -279,13 +286,6 @@
       <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-medical-device-classification</guid>
       <pubDate>2026-10-07 00:00:00 +0000</pubDate>
       <description>China sorts every medical device into Class I, II or III by risk. The class decides everything downstream — whether you file or register, and which authority signs off. Here is the decision logic and the approval each class actually requires.</description>
-    </item>
-    <item>
-      <title>Bilibili Marketing for Foreign Brands in China</title>
-      <link>https://www.goods-infinite.com/insights/bilibili-marketing-foreign-brands-china</link>
-      <guid isPermaLink="true">https://www.goods-infinite.com/insights/bilibili-marketing-foreign-brands-china</guid>
-      <pubDate>2026-10-05 00:00:00 +0000</pubDate>
-      <description>Bilibili is where China&#x27;s urban under-35 consumers spend nearly two hours a day, and where advertising revenue is growing at 28% a year. This guide explains who is on the platform, how the Huahuo creator marketplace and Boost amplification product work, what Chinese advertising law requires of a creator campaign, and how content links to a compliant cross-border checkout.</description>
     </item>
   </channel>
 </rss>

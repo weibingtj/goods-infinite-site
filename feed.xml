@@ -6,7 +6,14 @@
     <atom:link href="https://www.goods-infinite.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Structured, source-clear guides on entering the China market, 1210 bonded import, import agents and compliance.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:48:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:47:43 +0000</lastBuildDate>
+    <item>
+      <title>Instant Retail in China: A Foreign Brand Playbook</title>
+      <link>https://www.goods-infinite.com/insights/instant-retail-china-foreign-brands</link>
+      <guid isPermaLink="true">https://www.goods-infinite.com/insights/instant-retail-china-foreign-brands</guid>
+      <pubDate>2026-12-02 00:00:00 +0000</pubDate>
+      <description>China&#x27;s instant retail market reached RMB 971.4 billion in 2025 and is forecast to pass RMB 1 trillion in 2026. For a foreign brand, it is not another storefront — it is a different market-entry structure. 1210 bonded cross-border stock cannot legally feed a 30-minute front warehouse; that requires general-trade import, a local importer of record and physical inventory inside a city. This guide explains the three platforms, the front-warehouse economics, the paperwork, the categories that convert, and how to sequence instant retail after a compliant launch.</description>
+    </item>
     <item>
       <title>Payment Terms When Selling to China: A Risk Guide</title>
       <link>https://www.goods-infinite.com/insights/china-payment-terms-trade-finance-distributors</link>
@@ -279,13 +286,6 @@
       <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-consumer-segmentation-city-tier-income</guid>
       <pubDate>2026-10-07 00:00:00 +0000</pubDate>
       <description>China is not one market but a stack of markets. This guide segments Chinese consumers by city tier, household income quintile and age cohort using 2025 official data, so a foreign brand can fund a beachhead instead of a national launch.</description>
-    </item>
-    <item>
-      <title>Medical Device in China: Which Class (I/II/III) and What Approval?</title>
-      <link>https://www.goods-infinite.com/insights/china-medical-device-classification</link>
-      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-medical-device-classification</guid>
-      <pubDate>2026-10-07 00:00:00 +0000</pubDate>
-      <description>China sorts every medical device into Class I, II or III by risk. The class decides everything downstream — whether you file or register, and which authority signs off. Here is the decision logic and the approval each class actually requires.</description>
     </item>
   </channel>
 </rss>

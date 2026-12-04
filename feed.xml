@@ -6,7 +6,14 @@
     <atom:link href="https://www.goods-infinite.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Structured, source-clear guides on entering the China market, 1210 bonded import, import agents and compliance.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 03:48:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:42:47 +0000</lastBuildDate>
+    <item>
+      <title>China Service Consumption: A Foreign Brand Playbook</title>
+      <link>https://www.goods-infinite.com/insights/china-service-consumption-foreign-brands</link>
+      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-service-consumption-foreign-brands</guid>
+      <pubDate>2026-12-04 00:00:00 +0000</pubDate>
+      <description>Service consumption took 46.1 percent of China&#x27;s per-capita household spending in 2025 — RMB 13,602 per person. For a foreign brand that changes both the market-size number you should use and the way physical imports are sold. This guide reads the official household and retail data, maps the categories that still grow, and shows how to test a services-led entry before committing to a national launch.</description>
+    </item>
     <item>
       <title>Instant Retail in China: A Foreign Brand Playbook</title>
       <link>https://www.goods-infinite.com/insights/instant-retail-china-foreign-brands</link>
@@ -279,13 +286,6 @@
       <guid isPermaLink="true">https://www.goods-infinite.com/insights/selling-on-1688-china-b2b</guid>
       <pubDate>2026-10-09 00:00:00 +0000</pubDate>
       <description>1688 is Alibaba&#x27;s domestic wholesale marketplace — not an export channel, and not a store a foreign brand can open in its own name. Here is the legal gate, the direction test that separates 1688 from Alibaba.com, and what selling B2B into China actually requires.</description>
-    </item>
-    <item>
-      <title>China Consumer Segmentation by City Tier and Income</title>
-      <link>https://www.goods-infinite.com/insights/china-consumer-segmentation-city-tier-income</link>
-      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-consumer-segmentation-city-tier-income</guid>
-      <pubDate>2026-10-07 00:00:00 +0000</pubDate>
-      <description>China is not one market but a stack of markets. This guide segments Chinese consumers by city tier, household income quintile and age cohort using 2025 official data, so a foreign brand can fund a beachhead instead of a national launch.</description>
     </item>
   </channel>
 </rss>

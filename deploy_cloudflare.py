@@ -59,15 +59,24 @@ def main():
     # shell, and a managed Node install may not be on PATH inside subprocess.
     npx = os.environ.get("NPM_EXECUTABLE")
     if not npx:
-        candidate = (HERE.parent / ".workbuddy" / "binaries" / "node"
-                     / "versions" / "22.22.2" / "npx.cmd")
-        fallback = r"C:\Users\Administrator\.workbuddy\binaries\node\versions\22.22.2\npx.cmd"
-        if candidate.exists():
-            npx = str(candidate)
-        elif os.path.exists(fallback):
-            npx = fallback
-        else:
-            npx = "npx"
+        # Node version folders are auto-updated by the host (22.22.2 -> 22.23.4 ...),
+        # so never hardcode one. Pick the newest installed version that has npx.cmd.
+        roots = [
+            Path.home() / ".workbuddy" / "binaries" / "node" / "versions",
+            HERE.parent / ".workbuddy" / "binaries" / "node" / "versions",
+        ]
+        npx = "npx"
+        for root in roots:
+            if not root.is_dir():
+                continue
+            candidates = sorted(
+                (d for d in root.iterdir() if d.is_dir() and (d / "npx.cmd").exists()),
+                key=lambda d: d.name,
+                reverse=True,
+            )
+            if candidates:
+                npx = str(candidates[0] / "npx.cmd")
+                break
     print(f"      using runner: {npx}")
 
     cmd = (f'"{npx}" --yes wrangler@latest pages deploy . '

@@ -6,7 +6,14 @@
     <atom:link href="https://www.goods-infinite.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Structured, source-clear guides on entering the China market, 1210 bonded import, import agents and compliance.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:44:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:44:27 +0000</lastBuildDate>
+    <item>
+      <title>China Customs IP Recordation: A Foreign Brand Guide</title>
+      <link>https://www.goods-infinite.com/insights/china-customs-ip-recordation-foreign-brands</link>
+      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-customs-ip-recordation-foreign-brands</guid>
+      <pubDate>2026-12-09 00:00:00 +0000</pubDate>
+      <description>A Chinese trademark does not stop fakes at the border. How foreign brands record IP with China Customs, the two enforcement modes, and why filing is free.</description>
+    </item>
     <item>
       <title>China Market Entry: Reading the 2026 Price Rebound</title>
       <link>https://www.goods-infinite.com/insights/china-price-index-market-entry-2026</link>
@@ -279,13 +286,6 @@
       <guid isPermaLink="true">https://www.goods-infinite.com/insights/weibo-marketing-foreign-brands-china</guid>
       <pubDate>2026-10-12 00:00:00 +0000</pubDate>
       <description>Weibo still reaches 254 million daily users, but monthly actives fell to 561 million and advertising revenue slipped 1% in Q2 2026. This guide explains what Weibo marketing is actually for, which formats a foreign brand can buy, and the labelling and hot-search rules that limit what you may say.</description>
-    </item>
-    <item>
-      <title>China Joint Venture or WFOE for China Market Entry</title>
-      <link>https://www.goods-infinite.com/insights/china-joint-venture-vs-wfoe</link>
-      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-joint-venture-vs-wfoe</guid>
-      <pubDate>2026-10-09 00:00:00 +0000</pubDate>
-      <description>A China joint venture stopped being a legal requirement in 2020, and the 2024 negative list removed the last manufacturing restrictions. This guide compares joint venture, WFOE and importer-of-record structures against China&#x27;s current capital, control and exit rules.</description>
     </item>
   </channel>
 </rss>

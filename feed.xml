@@ -6,7 +6,14 @@
     <atom:link href="https://www.goods-infinite.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Structured, source-clear guides on entering the China market, 1210 bonded import, import agents and compliance.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:43:34 +0000</lastBuildDate>
+    <item>
+      <title>China B2B Lead Generation: A WeChat Playbook</title>
+      <link>https://www.goods-infinite.com/insights/china-b2b-lead-generation-wechat</link>
+      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-b2b-lead-generation-wechat</guid>
+      <pubDate>2026-12-14 00:00:00 +0000</pubDate>
+      <description>A practical WeChat and WeCom system for foreign B2B brands selling into China: capture high-intent inquiries, qualify long-cycle buyers, keep customer data portable, and measure qualified pipeline instead of follower counts.</description>
+    </item>
     <item>
       <title>China Market Entry: 2026 Imports by Category</title>
       <link>https://www.goods-infinite.com/insights/china-market-entry-2026-imports-by-category</link>
@@ -279,13 +286,6 @@
       <guid isPermaLink="true">https://www.goods-infinite.com/insights/zhihu-marketing-foreign-brands-china</guid>
       <pubDate>2026-10-14 00:00:00 +0000</pubDate>
       <description>Zhihu holds 993 million pieces of content from 81.5 million creators, and its answers are what Chinese search engines and AI assistants quote. This guide explains what Zhihu marketing is for, which formats a foreign brand can buy, and why most overseas brands cannot open an advertising account themselves.</description>
-    </item>
-    <item>
-      <title>Appointing a China Commercial Representative: What a Local Representative Can Legally Do</title>
-      <link>https://www.goods-infinite.com/insights/china-commercial-representative</link>
-      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-commercial-representative</guid>
-      <pubDate>2026-10-13 00:00:00 +0000</pubDate>
-      <description>A China-side commercial representative is a mandate plus a power of attorney — not an entity. Here is the legal difference between an intermediary, an agent and a commission agent, why a representative office cannot sell, when appointing a representative creates a taxable presence in China, and how to structure the appointment so it holds.</description>
     </item>
   </channel>
 </rss>

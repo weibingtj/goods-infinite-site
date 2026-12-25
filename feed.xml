@@ -6,7 +6,14 @@
     <atom:link href="https://www.goods-infinite.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Structured, source-clear guides on entering the China market, 1210 bonded import, import agents and compliance.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:42:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:44:24 +0000</lastBuildDate>
+    <item>
+      <title>China Government Procurement for Foreign Brands</title>
+      <link>https://www.goods-infinite.com/insights/china-government-procurement-domestic-product-standard</link>
+      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-government-procurement-domestic-product-standard</guid>
+      <pubDate>2026-12-25 00:00:00 +0000</pubDate>
+      <description>China&#x27;s government procurement market reached RMB 3.32 trillion in 2025, and from 1 January 2026 a new domestic-product standard gives qualifying goods a 20% price evaluation advantage. This guide explains what the rule actually tests, why brand nationality is not the deciding factor, which categories are excluded, and how a foreign brand decides between importing, China-based production and commercial distribution.</description>
+    </item>
     <item>
       <title>China Market Entry: What 2027 Policy Signals Mean</title>
       <link>https://www.goods-infinite.com/insights/china-market-entry-2027-policy-signals</link>
@@ -279,13 +286,6 @@
       <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-cold-chain-warehousing</guid>
       <pubDate>2026-10-16 00:00:00 +0000</pubDate>
       <description>Cold-chain storage in China is a mandatory food-safety regime before it is a logistics choice. This guide covers the -18°C and 0–10°C limits under GB 31605-2020, bonded versus duty-paid storage for temperature-sensitive goods, the seven things customs inspects on a frozen consignment under GACC Order No. 249, the 1210 bonded route&#x27;s cost advantage, which of the five gateway cities can hold your temperature band, and why a returned frozen unit is a write-off rather than a resale.</description>
-    </item>
-    <item>
-      <title>Importing Pet Food to China: GACC Quarantine Access, MOA Registration and the 2026 Rule Change</title>
-      <link>https://www.goods-infinite.com/insights/importing-pet-food-to-china</link>
-      <guid isPermaLink="true">https://www.goods-infinite.com/insights/importing-pet-food-to-china</guid>
-      <pubDate>2026-10-16 00:00:00 +0000</pubDate>
-      <description>Pet food is legally feed in China, not food — and that one classification decision sends you down a completely different approval track. This guide sets out the two parallel regimes you must clear: GACC quarantine access plus overseas manufacturer registration, and MOA product registration (进口登记证), which products need which, the Chinese label rules, the quarantine permit that blocks brands without a mainland entity, and the amendments taking effect on 1 November 2026.</description>
     </item>
   </channel>
 </rss>

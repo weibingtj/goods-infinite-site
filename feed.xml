@@ -6,7 +6,14 @@
     <atom:link href="https://www.goods-infinite.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Structured, source-clear guides on entering the China market, 1210 bonded import, import agents and compliance.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:44:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:44:45 +0000</lastBuildDate>
+    <item>
+      <title>China Market Entry: The First-Store Economy</title>
+      <link>https://www.goods-infinite.com/insights/china-first-store-economy-flagship-launch</link>
+      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-first-store-economy-flagship-launch</guid>
+      <pubDate>2026-12-28 00:00:00 +0000</pubDate>
+      <description>China&#x27;s 2026 consumption plan explicitly backs high-level first stores by foreign brands and faster import of debut products, with 50 pilot cities and RMB 8.6 billion in first-tranche support. Yet more than 2,300 quality first stores opened in the first half of 2026, openings fell 4.14% year on year, and 85.26% of consumers made only one purchase. This guide separates the real policy tailwind from the &#x27;first&#x27; label and sets out the import, city-selection and repeat-purchase discipline a foreign brand needs before signing a flagship lease.</description>
+    </item>
     <item>
       <title>China Government Procurement for Foreign Brands</title>
       <link>https://www.goods-infinite.com/insights/china-government-procurement-domestic-product-standard</link>
@@ -279,13 +286,6 @@
       <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-product-recall-samr-enforcement</guid>
       <pubDate>2026-10-19 00:00:00 +0000</pubDate>
       <description>In China a recall is a statutory duty, not a reputational choice — and for an imported product it usually lands on a party inside China, not on the foreign brand. This guide maps the five parallel recall regimes (consumer goods, motor vehicles, food, drugs, medical devices), who the law deems the &#x27;producer&#x27; in each, the deadlines that start running the moment you learn of a defect, the penalties for refusing to recall, and the 2026 rules that make a mainland service provider the recall-performing entity for cross-border e-commerce.</description>
-    </item>
-    <item>
-      <title>Cold-Chain Storage in China Bonded Warehouses</title>
-      <link>https://www.goods-infinite.com/insights/china-cold-chain-warehousing</link>
-      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-cold-chain-warehousing</guid>
-      <pubDate>2026-10-16 00:00:00 +0000</pubDate>
-      <description>Cold-chain storage in China is a mandatory food-safety regime before it is a logistics choice. This guide covers the -18°C and 0–10°C limits under GB 31605-2020, bonded versus duty-paid storage for temperature-sensitive goods, the seven things customs inspects on a frozen consignment under GACC Order No. 249, the 1210 bonded route&#x27;s cost advantage, which of the five gateway cities can hold your temperature band, and why a returned frozen unit is a write-off rather than a resale.</description>
     </item>
   </channel>
 </rss>

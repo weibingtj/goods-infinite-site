@@ -6,7 +6,14 @@
     <atom:link href="https://www.goods-infinite.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Structured, source-clear guides on entering the China market, 1210 bonded import, import agents and compliance.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 03:44:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:42:29 +0000</lastBuildDate>
+    <item>
+      <title>Cross-Border E-Commerce China: 1210 Return Rules</title>
+      <link>https://www.goods-infinite.com/insights/china-1210-cross-district-returns</link>
+      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-1210-cross-district-returns</guid>
+      <pubDate>2026-12-30 00:00:00 +0000</pubDate>
+      <description>China&#x27;s GACC Announcement No. 164 of 2026 replaces the &#x27;return to the original bonded zone&#x27; rule with nationwide cross-district returns for 1210 bonded imports. Built on a Hangzhou Customs pilot of 916,700 return declarations and RMB 48 million in saved operating costs, the rule lets a foreign brand consolidate returns into one qualified receiving warehouse. This guide sets out what changed, the dedicated ledger and WMS conditions, the unchanged 30-day and 45-day tax clocks, and the checklist for choosing a return hub.</description>
+    </item>
     <item>
       <title>China Market Entry: The First-Store Economy</title>
       <link>https://www.goods-infinite.com/insights/china-first-store-economy-flagship-launch</link>
@@ -279,13 +286,6 @@
       <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-cross-border-ecommerce-listings</guid>
       <pubDate>2026-10-19 00:00:00 +0000</pubDate>
       <description>In China&#x27;s cross-border retail import model the product page is not marketing copy — it is the legal Chinese label, the risk disclosure the shopper must accept before ordering, and the first and only storefront most foreign brands get. This guide covers what the page must carry under the 2018 cross-border import rules, why a translated listing loses the search, the title and detail-page architecture that converts, the advertising words that trigger enforcement, and how to measure a listing once it is live.</description>
-    </item>
-    <item>
-      <title>Product Recall and SAMR Enforcement in China: What Happens If Your Product Is Non-Compliant</title>
-      <link>https://www.goods-infinite.com/insights/china-product-recall-samr-enforcement</link>
-      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-product-recall-samr-enforcement</guid>
-      <pubDate>2026-10-19 00:00:00 +0000</pubDate>
-      <description>In China a recall is a statutory duty, not a reputational choice — and for an imported product it usually lands on a party inside China, not on the foreign brand. This guide maps the five parallel recall regimes (consumer goods, motor vehicles, food, drugs, medical devices), who the law deems the &#x27;producer&#x27; in each, the deadlines that start running the moment you learn of a defect, the penalties for refusing to recall, and the 2026 rules that make a mainland service provider the recall-performing entity for cross-border e-commerce.</description>
     </item>
   </channel>
 </rss>

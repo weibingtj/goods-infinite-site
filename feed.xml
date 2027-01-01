@@ -6,7 +6,14 @@
     <atom:link href="https://www.goods-infinite.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Structured, source-clear guides on entering the China market, 1210 bonded import, import agents and compliance.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:42:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:44:03 +0000</lastBuildDate>
+    <item>
+      <title>China Market Entry: Hainan Duty-Free Beauty Pilot</title>
+      <link>https://www.goods-infinite.com/insights/china-hainan-duty-free-cosmetics-pilot</link>
+      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-hainan-duty-free-cosmetics-pilot</guid>
+      <pubDate>2027-01-01 00:00:00 +0000</pubDate>
+      <description>From 1 January 2027, NMPA Announcement No. 114 of 2026 opens a two-year pilot allowing imported cosmetics sold only in Hainan&#x27;s offshore duty-free stores to skip the home-market sales proof and, conditionally, routine lab reports. With RMB 8.11 billion of duty-free cosmetics sold in January–October 2026, the route is a real global-synchronised debut channel for foreign beauty brands — but it is ring-fenced to Hainan ports, Haikou Customs and one-item-one-code traceability. This guide explains what the pilot actually waives, what it does not, and how to use it inside a disciplined China market entry sequence.</description>
+    </item>
     <item>
       <title>Cross-Border E-Commerce China: 1210 Return Rules</title>
       <link>https://www.goods-infinite.com/insights/china-1210-cross-district-returns</link>
@@ -279,13 +286,6 @@
       <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-pipl-data-compliance-cross-border-ecommerce</guid>
       <pubDate>2026-10-21 00:00:00 +0000</pubDate>
       <description>Selling to Chinese consumers through 1210 bonded or 9610 direct-mail means you are processing Chinese personal information — whether or not you have a Chinese entity. Here is what PIPL actually requires, the three export gateways, the exemption most cross-border sellers can use, and the filings you cannot skip.</description>
-    </item>
-    <item>
-      <title>China Cross-Border E-Commerce Listings That Convert</title>
-      <link>https://www.goods-infinite.com/insights/china-cross-border-ecommerce-listings</link>
-      <guid isPermaLink="true">https://www.goods-infinite.com/insights/china-cross-border-ecommerce-listings</guid>
-      <pubDate>2026-10-19 00:00:00 +0000</pubDate>
-      <description>In China&#x27;s cross-border retail import model the product page is not marketing copy — it is the legal Chinese label, the risk disclosure the shopper must accept before ordering, and the first and only storefront most foreign brands get. This guide covers what the page must carry under the 2018 cross-border import rules, why a translated listing loses the search, the title and detail-page architecture that converts, the advertising words that trigger enforcement, and how to measure a listing once it is live.</description>
     </item>
   </channel>
 </rss>
